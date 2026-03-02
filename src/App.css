@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+h2{
+    font-family: 'Tinos';
+    /* font-size:xxx-large; */
+}
